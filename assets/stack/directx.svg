@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="30" viewBox="0 0 82 30" fill="none">
+  <rect x="0.5" y="0.5" width="81" height="29" rx="6" fill="#21262D" stroke="#30363D"/>
+  <g transform="translate(11, 7.5) scale(0.75)"><path d="M4 4L16 16M16 4L4 16" stroke="#E6EDF3" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="33" y="19" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">DirectX</text>
+</svg>

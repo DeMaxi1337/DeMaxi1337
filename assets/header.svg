@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" fill="none">
+  <rect width="840" height="176" rx="10" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="839" height="175" rx="9.5" stroke="#21262D"/>
+
+  <!-- Left vertical accent bar -->
+  <rect x="32" y="34" width="3" height="108" rx="1.5" fill="#E6EDF3"/>
+
+  <!-- Main identity block -->
+  <text x="52" y="64" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="36" letter-spacing="-0.7">
+    DeMaxi1337
+  </text>
+  <text x="52" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.3">
+    Reverse Engineer  ·  Internal Tooling  ·  Visual &amp; UI Designer
+  </text>
+
+  <text x="52" y="122" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
+    Low-level binary analysis, x64 internals, custom DirectX / ImGui
+  </text>
+  <text x="52" y="142" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
+    interfaces, and motion direction.
+  </text>
+
+  <!-- Right modular focus panel -->
+  <rect x="616" y="32" width="192" height="112" rx="8" fill="#161B22" stroke="#21262D"/>
+  <text x="634" y="56" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.8">
+    FOCUS
+  </text>
+  <line x1="634" y1="66" x2="790" y2="66" stroke="#21262D" stroke-width="1"/>
+  <text x="634" y="86" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    01  Game Internals
+  </text>
+  <text x="634" y="106" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    02  UI / DirectX / ImGui
+  </text>
+  <text x="634" y="126" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    03  Motion &amp; VFX
+  </text>
+</svg>

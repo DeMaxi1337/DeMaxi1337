@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" fill="none">
+  <rect width="840" height="240" rx="12" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="839" height="239" rx="11.5" stroke="#21262D"/>
+
+  <!-- Subtle 8px modular grid accent on the right -->
+  <g opacity="0.14" stroke="#8B949E" stroke-width="1">
+    <line x1="560" y1="24" x2="560" y2="216"/>
+    <line x1="624" y1="24" x2="624" y2="216"/>
+    <line x1="688" y1="24" x2="688" y2="216"/>
+    <line x1="752" y1="24" x2="752" y2="216"/>
+    <line x1="536" y1="56" x2="800" y2="56"/>
+    <line x1="536" y1="120" x2="800" y2="120"/>
+    <line x1="536" y1="184" x2="800" y2="184"/>
+  </g>
+
+  <!-- Minimal geometric wireframe emblem (right) -->
+  <g transform="translate(656, 120)">
+    <rect x="-56" y="-56" width="112" height="112" rx="8" stroke="#30363D" stroke-width="1.5" fill="#161B22" fill-opacity="0.55"/>
+    <rect x="-36" y="-36" width="72" height="72" rx="4" stroke="#8B949E" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="0" cy="0" r="18" stroke="#E6EDF3" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="3" fill="#E6EDF3"/>
+    <line x1="-26" y1="0" x2="-10" y2="0" stroke="#8B949E" stroke-width="1"/>
+    <line x1="10" y1="0" x2="26" y2="0" stroke="#8B949E" stroke-width="1"/>
+    <line x1="0" y1="-26" x2="0" y2="-10" stroke="#8B949E" stroke-width="1"/>
+    <line x1="0" y1="10" x2="0" y2="26" stroke="#8B949E" stroke-width="1"/>
+  </g>
+
+  <!-- Editorial Typography (left) -->
+  <text x="48" y="64" fill="#8B949E" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" letter-spacing="0.4">
+    Reverse Engineering · Internal Tooling · Visual Direction
+  </text>
+
+  <text x="48" y="114" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="42" letter-spacing="-0.8">
+    DeMaxi1337
+  </text>
+
+  <text x="48" y="152" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+    Working across low-level game internals, custom ImGui / DirectX
+  </text>
+  <text x="48" y="174" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+    interfaces, and motion design.
+  </text>
+
+  <!-- Bottom metadata strip -->
+  <rect x="48" y="196" width="8" height="8" rx="2" fill="#E6EDF3"/>
+  <text x="64" y="204" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">
+    C / C++ · IDA · x64dbg · DirectX · Figma · After Effects
+  </text>
+</svg>
