@@ -4,7 +4,7 @@
 
 # who am i
 
-I'm **DeMaxi1337** - a software engineer, game modder, visual designer, digital artist.
+I'm **DeMaxi1337** - a software engineer, game modder, visual designer, digital artist.    
 I spend my time dissecting game binaries, building internal C/C++ tooling and Lua scripting APIs, and shaping how those tools actually look and feel on screen. I care deeply about making technical tools look clean and aesthetic, while still being rock-solid under the hood.
 
 <p align="center">
