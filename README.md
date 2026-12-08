@@ -6,6 +6,7 @@
 
 I'm **DeMaxi1337** - a software engineer, game modder, visual designer, digital artist  
 I spend my time dissecting game binaries, building internal C/C++ tooling and Lua scripting APIs, and shaping how those tools actually look and feel on screen. I care deeply about making technical tools look clean and aesthetic, while still being rock-solid under the hood.
+
 <p align="center">
   <a href="https://www.youtube.com/@DeMaxi"><img src="./assets/social/youtube.svg" alt="YouTube" /></a>&nbsp;
   <a href="https://t.me/demaxi1338"><img src="./assets/social/telegram.svg" alt="Telegram" /></a>&nbsp;
@@ -14,6 +15,7 @@ I spend my time dissecting game binaries, building internal C/C++ tooling and Lu
   <a href="https://discord.com/users/374990982422200322"><img src="./assets/social/discord.svg" alt="Discord" /></a>&nbsp;
   <a href="https://soundcloud.com/demaxi1337"><img src="./assets/social/soundcloud.svg" alt="SoundCloud" /></a>
 </p>
+
 <br />
 
 ## Projects
@@ -24,6 +26,7 @@ I spend my time dissecting game binaries, building internal C/C++ tooling and Lu
 | **Epsilon Client** | Minecraft 1.8.9 | Lead Designer |
 | **JinxWare** | Counter-Strike: Source x64 | Developer |
 <br />
+
 ## Stack
 
 | Domain | Tools |
