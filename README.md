@@ -22,9 +22,9 @@ I spend my time dissecting game binaries, building internal C/C++ tooling and Lu
 
 | Project | Target | Role |
 | :--- | :--- | :--- |
-| **Neverhook** | Geometry Dash | Mod menu, internal tooling |
-| **Epsilon Client** | Minecraft `1.8.9` | Lead Designer — visual direction, HUD & UI |
-| **JinxWare** | Counter-Strike: Source `x64` | Internal cheat — architecture & interface |
+| **Neverhook** | Geometry Dash | Owner, Lead Developer |
+| **Epsilon Client** | Minecraft 1.8.9 | Lead Designer |
+| **JinxWare** | Counter-Strike: Source x64 | Developer |
 
 <br />
 
@@ -33,9 +33,9 @@ I spend my time dissecting game binaries, building internal C/C++ tooling and Lu
 | Domain | Tools |
 | :--- | :--- |
 | **Reverse Engineering** | <img src="./assets/stack/ida.svg" alt="IDA" /> <img src="./assets/stack/x64dbg.svg" alt="x64dbg" /> <img src="./assets/stack/ghidra.svg" alt="Ghidra" /> <img src="./assets/stack/cheatengine.svg" alt="Cheat Engine" /> <img src="./assets/stack/wireshark.svg" alt="Wireshark" /> |
-| **Languages & Web** | <img src="./assets/stack/c.svg" alt="C" /> <img src="./assets/stack/cpp.svg" alt="C++" /> <img src="./assets/stack/python.svg" alt="Python" /> <img src="./assets/stack/lua.svg" alt="Lua" /> <img src="./assets/stack/js.svg" alt="JavaScript" /> <img src="./assets/stack/htmlcss.svg" alt="HTML / CSS" /> |
-| **Graphics, UI & Typography** | <img src="./assets/stack/directx.svg" alt="DirectX" /> <img src="./assets/stack/imgui.svg" alt="ImGui" /> <img src="./assets/stack/figma.svg" alt="Figma" /> <img src="./assets/stack/photoshop.svg" alt="Photoshop" /> |
-| **VFX & Motion** | <img src="./assets/stack/aftereffects.svg" alt="After Effects" /> <img src="./assets/stack/premiere.svg" alt="Premiere Pro" /> |
+| **Languages, Web** | <img src="./assets/stack/c.svg" alt="C" /> <img src="./assets/stack/cpp.svg" alt="C++" /> <img src="./assets/stack/python.svg" alt="Python" /> <img src="./assets/stack/lua.svg" alt="Lua" /> <img src="./assets/stack/js.svg" alt="JavaScript" /> <img src="./assets/stack/htmlcss.svg" alt="HTML / CSS" /> |
+| **Graphics, UI, Typography** | <img src="./assets/stack/directx.svg" alt="DirectX" /> <img src="./assets/stack/imgui.svg" alt="ImGui" /> <img src="./assets/stack/figma.svg" alt="Figma" /> <img src="./assets/stack/photoshop.svg" alt="Photoshop" /> |
+| **VFX, Motion** | <img src="./assets/stack/aftereffects.svg" alt="After Effects" /> <img src="./assets/stack/premiere.svg" alt="Premiere Pro" /> |
 
 <br />
 
