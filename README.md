@@ -20,12 +20,12 @@ I spend my time dissecting game binaries, building internal C/C++ tooling and Lu
 
 ## Projects
 
-<table width="100%">
+<table>
   <thead>
     <tr>
-      <th width="26%" align="left">Project</th>
-      <th width="32%" align="left">Target</th>
-      <th width="42%" align="left">Role</th>
+      <th align="left">Project<br><img src="./assets/spacer.svg" width="220" height="1"></th>
+      <th align="left">Target<br><img src="./assets/spacer.svg" width="280" height="1"></th>
+      <th align="left">Role<br><img src="./assets/spacer.svg" width="350" height="1"></th>
     </tr>
   </thead>
   <tbody>
@@ -36,12 +36,12 @@ I spend my time dissecting game binaries, building internal C/C++ tooling and Lu
     </tr>
     <tr>
       <td><strong>Epsilon Client</strong></td>
-      <td>Minecraft <code>1.8.9</code></td>
+      <td>Minecraft 1.8.9</td>
       <td>Lead Designer</td>
     </tr>
     <tr>
       <td><strong>JinxWare</strong></td>
-      <td>Counter-Strike: Source <code>x64</code></td>
+      <td>Counter-Strike: Source x64</td>
       <td>Developer</td>
     </tr>
   </tbody>
@@ -51,11 +51,11 @@ I spend my time dissecting game binaries, building internal C/C++ tooling and Lu
 
 ## Stack
 
-<table width="100%">
+<table>
   <thead>
     <tr>
-      <th width="26%" align="left">Domain</th>
-      <th width="74%" align="left">Tools</th>
+      <th align="left">Domain<br><img src="./assets/spacer.svg" width="220" height="1"></th>
+      <th align="left">Tools<br><img src="./assets/spacer.svg" width="630" height="1"></th>
     </tr>
   </thead>
   <tbody>
